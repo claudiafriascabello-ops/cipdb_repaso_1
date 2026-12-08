@@ -1,5 +1,9 @@
 # cipdb_repaso_1
 
+[Archivo generado](estudio_1.md)
+
+
+
  Copyright 2026 Claudia Frías Cabello
 
    Licensed under the Apache License, Version 2.0 (the "License");
