@@ -1,0 +1,38 @@
+---
+title: "estudio_1.Rmd"
+author: "Claudia Frías Cabello"
+date: "`r Sys.Date()`"
+output: 
+  github_document:
+    html_preview: FALSE
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+```
+
+Informe reproducido mediante control de versiones.
+
+```{r librerias, include=FALSE}
+
+library(dplyr)
+library(ggplot2)
+
+```
+
+```{r tabla, include=TRUE}
+
+knitr::kable(head(ChickWeight, 6), align = "c", caption = "Seis primeras observaciones")
+
+```
+
+
+```{r gráfico, include=TRUE}
+
+ChickWeight |> 
+  ggplot(aes(x = Time, y = weight, colour = Diet))+
+  geom_jitter(width = 0.4, show.legend = F, alpha = 0.3)+
+  labs(title = "Peso frente al tiempo")
+
+```
+
